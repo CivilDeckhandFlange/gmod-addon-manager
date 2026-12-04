@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://civildeckhandflange.github.io/gmod-addon-manager/sitemap.xml
