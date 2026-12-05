@@ -1,16 +1,16 @@
 
 :root{
-  --bg:#08130f;
-  --panel:#17211d;
-  --ink:#eef8f1;
-  --ink-2:#eef8f1;
-  --muted:#93a99b;
-  --accent:#86efac;
-  --accent2:#fbbf24;
-  --line:#242e2a;
-  --line-strong:#444f4a;
-  --radius:18px;
-  --display:'Sora','Segoe UI',sans-serif;
+  --bg:#f5f0e6;
+  --panel:#fffdf8;
+  --ink:#221d16;
+  --ink-2:#221d16;
+  --muted:#6b6156;
+  --accent:#b4552d;
+  --accent2:#2f6b5e;
+  --line:#dcd7cd;
+  --line-strong:#beb9b0;
+  --radius:10px;
+  --display:'Inter','Segoe UI',sans-serif;
   --body:'Manrope','Segoe UI',sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
