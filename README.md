@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://civildeckhandflange.github.io/gmod-addon-manager/"><img src="assets/hero.svg" alt="GMOD Addon Manager panel preview" width="920"></a>
+<a href="https://civildeckhandflange.github.io/gmod-addon-manager/"><img src="assets/hero.svg" alt="GMOD Addon Manager preview banner" width="920"></a>
 </div>
 
 ## Summary
@@ -71,24 +71,24 @@ Each entry is written when you change it, so closing the window early loses noth
 ## Short answers
 
 <details>
-<summary>Does GMOD Addon Manager need an internet connection?</summary>
+<summary>Which GMOD Addon version does this work with?</summary>
 
-No. Every list, counter and note is written to a small folder on the machine you use, so Gmod Addon sessions keep working fully offline. A newer build is fetched only when you choose to download it.
+The panel is not wired into the GMOD Addon binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Can it see or change my game files?</summary>
+<summary>Will GMOD Addon online protection notice GMOD Addon Manager?</summary>
 
-It does not read or modify the Gmod Addon directory at all. You type the values you care about, and the tool stores them beside itself, so a fresh install of the game stays untouched and safe on disk.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits GMOD Addon files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Will my data survive a restart?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Yes. Entries are saved the moment you type them and reload when the panel opens, so closing the window or rebooting the PC never clears your work. Older notes stay readable for later comparison.
+Everything lives in a data folder next to GMOD Addon Manager itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>How is this different from a spreadsheet?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-The rows are pre-built around Gmod Addon: counters, timers and checklists follow the rules you actually play with, so you do not rebuild formulas after every patch or size change of the game.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Ownership note
